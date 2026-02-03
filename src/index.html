@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus Launcher</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/vaporwave.css">
+</head>
+<body data-theme="vaporwave">
+  <div id="custom-root"></div>
+  <div class="app-container">
+    <aside class="sidebar glass">
+      <div class="logo-section">
+        <div class="logo-ring">
+          <svg class="logo-svg" viewBox="0 0 100 100">
+            <circle class="logo-circle-outer" cx="50" cy="50" r="45"></circle>
+            <circle class="logo-circle-middle" cx="50" cy="50" r="35"></circle>
+            <circle class="logo-circle-inner" cx="50" cy="50" r="25"></circle>
+          </svg>
+        </div>
+        <div class="logo-title neon-text">NEXUS</div>
+        <div class="logo-subtitle">LAUNCHER</div>
+        <div class="logo-divider"></div>
+      </div>
+      <nav class="actions nav-menu">
+        <button class="nav-button active" data-view="library">
+          <span class="nav-icon-wrapper"><span class="nav-icon">🎮</span></span>
+          <span class="nav-text">Biblioteca</span>
+          <span class="nav-glow"></span>
+        </button>
+        <button class="nav-button" data-view="profile">
+          <span class="nav-icon-wrapper"><span class="nav-icon">👤</span></span>
+          <span class="nav-text">Perfil</span>
+          <span class="nav-glow"></span>
+        </button>
+        <button class="nav-button" data-view="settings">
+          <span class="nav-icon-wrapper"><span class="nav-icon">⚙️</span></span>
+          <span class="nav-text">Configurações</span>
+          <span class="nav-glow"></span>
+        </button>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="version">
+          <span class="version-label">NEXUS</span>
+          <span class="version-number">v0.1.0</span>
+        </div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <div id="app"></div>
+      <div id="empty-state" style="display:none;">Nenhum jogo encontrado.</div>
+    </main>
+  </div>
+  <div class="drag-region"></div>
+  <div class="window-controls">
+    <button id="win-min" class="window-btn">—</button>
+    <button id="win-max" class="window-btn">□</button>
+    <button id="win-full" class="window-btn">⛶</button>
+    <button id="win-close" class="window-btn">×</button>
+  </div>
+  <script src="./main.js"></script>
+</body>

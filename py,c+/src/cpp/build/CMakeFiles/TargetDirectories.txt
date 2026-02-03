@@ -1,0 +1,3 @@
+C:/nexus-launcher/src/cpp/build/CMakeFiles/game_launcher_native.dir
+C:/nexus-launcher/src/cpp/build/CMakeFiles/edit_cache.dir
+C:/nexus-launcher/src/cpp/build/CMakeFiles/rebuild_cache.dir

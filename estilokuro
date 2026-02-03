@@ -1,0 +1,343 @@
+/* ==================== KURONAMI THEME - ULTRA PREMIUM ==================== */
+/* Cinza/Prata + Azul Ciano + Branco com acabamento metálico */
+
+body[data-theme="kuronami"] {
+    /* Colors */
+    --bg-primary: #05080d;
+    --bg-secondary: #0a0f1a;
+    --bg-tertiary: #141d2e;
+    
+    --accent-primary: #00d4ff;        /* Ciano elétrico */
+    --accent-secondary: #c9d6df;      /* Prata luminoso */
+    --accent-blue: #0088cc;           /* Azul tecnológico */
+    
+    --text-primary: #ffffff;
+    --text-secondary: #c9d6df;
+    --text-muted: #6b7d99;
+    
+    --button-primary-bg: linear-gradient(135deg, #0088cc 0%, #00d4ff 100%);
+    --button-text: #ffffff;
+    
+    --border-color: rgba(0, 212, 255, 0.3);
+    --glow-primary: rgba(0, 212, 255, 0.6);
+    --glow-secondary: rgba(201, 214, 223, 0.4);
+    
+    --gradient-primary: linear-gradient(135deg, #0088cc 0%, #00d4ff 50%, #c9d6df 100%);
+    
+    /* Animated Gradients */
+    --gradient-1: #05080d;
+    --gradient-2: #0088cc;
+    --gradient-3: #00d4ff;
+    --gradient-4: #c9d6df;
+    
+    color: var(--text-primary);
+}
+
+/* Background Image System */
+body[data-theme="kuronami"] .background-image {
+    background-image: var(--custom-bg-kuronami, url('../assets/bg-kuronami.jpg'));
+    filter: blur(0.2px) brightness(0.4) saturate(0.1);
+}
+
+body[data-theme="kuronami"] .background-overlay {
+    background: linear-gradient(
+        135deg,
+        rgba(5, 8, 13, 0.9) 0%,
+        rgba(0, 136, 204, 0.15) 25%,
+        rgba(0, 212, 255, 0.15) 50%,
+        rgba(201, 214, 223, 0.1) 75%,
+        rgba(5, 8, 13, 0.9) 100%
+    );
+}
+
+/* Sidebar */
+body[data-theme="kuronami"] .sidebar {
+    background: linear-gradient(
+        180deg,
+        rgba(10, 15, 26, 0.95) 0%,
+        rgba(5, 8, 13, 0.95) 100%
+    );
+    border-right-color: var(--accent-primary);
+    box-shadow: 
+        inset -1px 0 20px rgba(0, 212, 255, 0.2),
+        5px 0 30px rgba(0, 0, 0, 0.7);
+}
+
+body[data-theme="kuronami"] .logo-title {
+    background: linear-gradient(135deg, #00d4ff, #c9d6df);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 1));
+}
+
+body[data-theme="kuronami"] .logo-circle-outer {
+    stroke: #00d4ff;
+    filter: drop-shadow(0 0 10px rgba(0, 212, 255, 1));
+}
+
+body[data-theme="kuronami"] .logo-circle-middle {
+    stroke: #0088cc;
+    filter: drop-shadow(0 0 10px rgba(0, 136, 204, 0.8));
+}
+
+body[data-theme="kuronami"] .logo-circle-inner {
+    stroke: #c9d6df;
+    filter: drop-shadow(0 0 10px rgba(201, 214, 223, 0.6));
+}
+
+/* Navigation */
+body[data-theme="kuronami"] .nav-button {
+    color: var(--text-secondary);
+}
+
+body[data-theme="kuronami"] .nav-button:hover {
+    background: linear-gradient(90deg, rgba(0, 212, 255, 0.15), transparent);
+    color: #00d4ff;
+}
+
+body[data-theme="kuronami"] .nav-button.active {
+    background: linear-gradient(90deg, rgba(0, 136, 204, 0.2), transparent);
+    color: #c9d6df;
+    border-left-color: #00d4ff;
+}
+
+body[data-theme="kuronami"] .nav-glow {
+    background: linear-gradient(180deg, #00d4ff, #0088cc);
+    box-shadow: 
+        0 0 20px rgba(0, 212, 255, 1),
+        0 0 40px rgba(0, 136, 204, 0.5);
+}
+
+/* Cards & Panels */
+body[data-theme="kuronami"] .glass {
+    background: rgba(10, 15, 26, 0.5);
+    border: 1px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 
+        0 8px 32px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(0, 212, 255, 0.1),
+        0 0 20px rgba(0, 136, 204, 0.1);
+}
+
+body[data-theme="kuronami"] .game-card {
+    background: rgba(10, 15, 26, 0.4);
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+body[data-theme="kuronami"] .game-card:hover {
+    background: rgba(20, 29, 46, 0.7);
+    border-color: #00d4ff;
+    box-shadow: 
+        0 20px 50px rgba(0, 0, 0, 0.6),
+        0 0 50px rgba(0, 212, 255, 0.7),
+        inset 0 0 30px rgba(0, 136, 204, 0.15);
+    transform: translateY(-15px) scale(1.03);
+}
+
+body[data-theme="kuronami"] .game-card::before {
+    background: linear-gradient(135deg, #0088cc, #00d4ff, #c9d6df);
+}
+
+/* Inputs */
+body[data-theme="kuronami"] .search-input,
+body[data-theme="kuronami"] .settings-input,
+body[data-theme="kuronami"] .profile-input {
+    background: rgba(10, 15, 26, 0.6);
+    border-color: rgba(0, 212, 255, 0.4);
+    color: var(--text-primary);
+}
+
+body[data-theme="kuronami"] .search-input:focus,
+body[data-theme="kuronami"] .settings-input:focus,
+body[data-theme="kuronami"] .profile-input:focus {
+    background: rgba(20, 29, 46, 0.7);
+    border-color: #00d4ff;
+    box-shadow: 
+        0 0 30px rgba(0, 212, 255, 0.5),
+        inset 0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+body[data-theme="kuronami"] .search-glow,
+body[data-theme="kuronami"] .input-glow {
+    background: #00d4ff;
+}
+
+/* Buttons */
+body[data-theme="kuronami"] .btn-primary {
+    background: linear-gradient(135deg, #0088cc 0%, #00d4ff 50%, #0088cc 100%);
+    background-size: 200% 200%;
+    border-color: #00d4ff;
+    color: #fff;
+    font-weight: 900;
+    box-shadow: 
+        0 8px 25px rgba(0, 136, 204, 0.4),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    animation: gradientShift 3s ease infinite;
+}
+
+body[data-theme="kuronami"] .btn-primary:hover {
+    box-shadow: 
+        0 12px 40px rgba(0, 212, 255, 0.7),
+        0 0 50px rgba(0, 136, 204, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    transform: translateY(-5px) scale(1.02);
+}
+
+body[data-theme="kuronami"] .btn-secondary {
+    background: rgba(10, 15, 26, 0.5);
+    border-color: rgba(0, 212, 255, 0.5);
+    color: var(--text-primary);
+}
+
+body[data-theme="kuronami"] .btn-secondary:hover {
+    background: rgba(20, 29, 46, 0.7);
+    border-color: #c9d6df;
+    box-shadow: 
+        0 8px 30px rgba(201, 214, 223, 0.3),
+        inset 0 0 20px rgba(0, 212, 255, 0.1);
+}
+
+body[data-theme="kuronami"] .btn-play {
+    background: linear-gradient(135deg, #0088cc 0%, #00d4ff 50%, #c9d6df 100%);
+    background-size: 200% 200%;
+    border: 4px solid #00d4ff;
+    color: #000;
+    box-shadow: 
+        0 15px 50px rgba(0, 136, 204, 0.6),
+        0 0 70px rgba(0, 212, 255, 0.5),
+        inset 0 2px 0 rgba(255, 255, 255, 0.3);
+    animation: gradientShift 3s ease infinite, playPulseKuronami 2s ease-in-out infinite;
+}
+
+@keyframes playPulseKuronami {
+    0%, 100% {
+        box-shadow: 
+            0 15px 50px rgba(0, 136, 204, 0.6),
+            0 0 70px rgba(0, 212, 255, 0.5);
+    }
+    50% {
+        box-shadow: 
+            0 20px 60px rgba(0, 136, 204, 0.8),
+            0 0 90px rgba(0, 212, 255, 0.7),
+            0 0 110px rgba(201, 214, 223, 0.4);
+    }
+}
+
+body[data-theme="kuronami"] .btn-play:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+/* Game Details */
+body[data-theme="kuronami"] .game-title-detail {
+    background: linear-gradient(135deg, #00d4ff, #c9d6df);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 30px rgba(0, 212, 255, 1));
+}
+
+body[data-theme="kuronami"] .badge-genre {
+    background: linear-gradient(135deg, #0088cc, #00d4ff);
+    color: #000;
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.6);
+}
+
+body[data-theme="kuronami"] .badge-rating {
+    background: rgba(0, 136, 204, 0.2);
+    border-color: #00d4ff;
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.4);
+}
+
+body[data-theme="kuronami"] .badge-rating svg {
+    fill: #c9d6df;
+    filter: drop-shadow(0 0 5px rgba(201, 214, 223, 0.8));
+}
+
+body[data-theme="kuronami"] .stat-icon-wrapper {
+    background: linear-gradient(135deg, #0088cc, #00d4ff);
+    box-shadow: 
+        0 0 20px rgba(0, 212, 255, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+body[data-theme="kuronami"] .stat-value {
+    color: #00d4ff;
+    text-shadow: 0 0 20px rgba(0, 212, 255, 1);
+}
+
+/* Status & Metrics */
+body[data-theme="kuronami"] .status-indicator {
+    background: #00d4ff;
+    box-shadow: 
+        0 0 10px rgba(0, 212, 255, 1),
+        0 0 20px rgba(0, 212, 255, 0.6);
+}
+
+body[data-theme="kuronami"] .metric-fill {
+    background: linear-gradient(90deg, #0088cc, #00d4ff, #c9d6df);
+}
+
+/* Profile */
+body[data-theme="kuronami"] .avatar-ring {
+    background: conic-gradient(
+        from 0deg,
+        #0088cc,
+        #00d4ff,
+        #c9d6df,
+        #0088cc
+    );
+    box-shadow: 0 0 40px rgba(0, 212, 255, 0.8);
+}
+
+body[data-theme="kuronami"] .avatar-edit-btn {
+    background: linear-gradient(135deg, #0088cc, #00d4ff);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.7);
+}
+
+body[data-theme="kuronami"] .stat-value-large {
+    background: linear-gradient(135deg, #00d4ff, #c9d6df);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.6));
+}
+
+/* Theme Preview */
+body[data-theme="kuronami"] .kuronami-preview {
+    background: linear-gradient(135deg, #05080d, #0088cc, #00d4ff, #c9d6df);
+    box-shadow: 
+        inset 0 0 30px rgba(0, 212, 255, 0.3),
+        0 0 20px rgba(0, 136, 204, 0.5);
+}
+
+/* Scrollbar */
+body[data-theme="kuronami"] ::-webkit-scrollbar-track {
+    background: rgba(5, 8, 13, 0.6);
+}
+
+body[data-theme="kuronami"] ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #0088cc, #00d4ff, #c9d6df);
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.6);
+}
+
+body[data-theme="kuronami"] ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #c9d6df, #00d4ff, #0088cc);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 1);
+}
+
+/* Special Effects */
+body[data-theme="kuronami"] .neon-text {
+    text-shadow: 
+        0 0 10px rgba(0, 212, 255, 1),
+        0 0 20px rgba(0, 212, 255, 0.8),
+        0 0 30px rgba(0, 136, 204, 0.6),
+        0 0 40px rgba(201, 214, 223, 0.4);
+}
+
+body[data-theme="kuronami"] .gradient-text {
+    background: linear-gradient(135deg, #00d4ff 0%, #c9d6df 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}

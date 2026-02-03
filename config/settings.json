@@ -1,0 +1,26 @@
+{
+    "theme": "vaporwave",
+    "language": "pt-BR",
+    "scan_folders": [
+        "C:\\Users\\bueno\\Downloads\\teste\\Terraria-SteamRIP.com\\Terraria",
+        "C:\\Users\\bueno\\Downloads\\teste\\Balatro",
+        "C:\\Users\\bueno\\Downloads\\The-Binding-of-Isaac-Rebirth-SteamRIP.com\\The Binding of Isaac Rebirth"
+    ],
+    "auto_scan_on_startup": true,
+    "igdb_client_id": "0k8q56impu7rrwmtab49o1qz9kqre3",
+    "igdb_client_secret": "pqwwqd4fwn0utsomsly3a4co62akr8",
+    "user_profile": {
+        "name": "Bueno",
+        "avatar_path": "C:\\nexus-launcher\\data\\profiles\\avatar_.jpg"
+    },
+    "window": {
+        "width": 1536,
+        "height": 880,
+        "maximized": false
+    },
+    "library": {
+        "grid_columns": 4,
+        "sort_by": "name",
+        "show_hidden_games": false
+    }
+}

@@ -1,0 +1,32 @@
+<section class="view active">
+  <header class="view-header glass">
+    <div class="header-left">
+      <h2 class="view-title gradient-text">Biblioteca de Jogos</h2>
+      <div class="header-stats">
+        <span class="stat-badge">
+          <span class="stat-icon">🎮</span>
+          <span class="stat-value" id="total-games">0</span>
+          <span class="stat-label">jogos</span>
+        </span>
+      </div>
+    </div>
+    <div class="header-controls">
+      <div class="search-wrapper">
+        <input type="text" class="search-input" placeholder="Buscar jogos...">
+        <div class="search-glow"></div>
+      </div>
+      <button class="btn-secondary pulse-on-hover" id="update-metadata" style="margin-right: 8px;">
+        <span>Atualizar Capas</span>
+      </button>
+      <button class="btn-primary pulse-on-hover" id="scan-games">
+        <span>Escanear Jogos</span>
+      </button>
+    </div>
+  </header>
+  <div class="games-grid" id="games-grid"></div>
+  <div class="empty-state" id="empty-state" style="display:none">
+    <h3 class="empty-title">Nenhum jogo encontrado</h3>
+    <p class="empty-description">Clique em "Escanear Jogos" para adicionar jogos</p>
+    <button class="btn-secondary" id="start-scan"><span>Começar</span></button>
+  </div>
+</section>

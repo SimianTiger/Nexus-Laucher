@@ -1,0 +1,60 @@
+<section class="view active">
+  <header class="view-header glass">
+    <h2 class="view-title gradient-text">Configurações</h2>
+  </header>
+  <div class="glass" style="padding:20px; margin-top:16px; display:grid; gap:16px">
+    <div>
+      <div class="meta">Tema</div>
+      <div style="display:flex; gap:8px; margin-top:6px">
+        <button class="btn-secondary" onclick="setTheme('vaporwave')">Vaporwave</button>
+        <button class="btn-secondary" onclick="setTheme('kuronami')">Kuronami</button>
+      </div>
+    </div>
+    <div>
+      <div class="meta">Fundo</div>
+      <div class="glass" style="padding:12px; display:flex; gap:8px; align-items:center; margin-top:6px">
+        <button class="btn-secondary" id="bg-mode-colors"><span>Cores</span></button>
+        <button class="btn-secondary" id="bg-mode-image"><span>Imagem</span></button>
+        <span style="flex:1"></span>
+        <button class="btn-secondary" id="bg-choose-default"><span>Padrão do Tema</span></button>
+        <button class="btn-secondary" id="bg-choose-file"><span>Escolher Imagem</span></button>
+      </div>
+    </div>
+    <div>
+      <div class="meta">Idioma</div>
+      <div style="display:flex; gap:8px; margin-top:6px">
+        <button class="btn-secondary">pt-BR</button>
+        <button class="btn-secondary">en-US</button>
+      </div>
+    </div>
+    <div>
+      <div class="meta">IGDB (Twitch)</div>
+      <div class="glass" style="padding:12px; display:grid; gap:8px; margin-top:6px">
+        <input id="igdb-client-id" type="text" class="profile-input" placeholder="Client ID">
+        <input id="igdb-client-secret" type="text" class="profile-input" placeholder="Client Secret">
+        <div style="display:flex; gap:8px">
+          <button class="btn-primary" id="save-igdb"><span>Salvar IGDB</span></button>
+          <button class="btn-secondary" id="update-metadata"><span>Atualizar Capas</span></button>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="meta" style="margin-bottom:8px">Pastas Monitoradas</div>
+      
+      <div class="glass" style="padding:16px; margin-bottom:12px">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px">
+           <div style="font-size:0.9em; opacity:0.8">Gerenciar locais de jogos</div>
+           <button class="btn-primary" id="add-game-dir">
+             <span>+ Adicionar Pasta</span>
+           </button>
+        </div>
+        
+        <ul id="game-dirs-list" style="list-style:none; padding:0; margin:0; display:grid; gap:8px; max-height:200px; overflow-y:auto">
+           <!-- Items will be injected here -->
+        </ul>
+      </div>
+
+      <!-- Opções avançadas removidas conforme solicitação -->
+    </div>
+  </div>
+</section>
